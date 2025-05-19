@@ -54,4 +54,4 @@ gem "redis", "~> 5.4"
 
 gem "mjml-rails", "~> 4.15"
 
-gem "rack-cors", "~> 2.0"
+gem "rack-cors", "~> 3.0"
