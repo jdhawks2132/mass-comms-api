@@ -52,6 +52,6 @@ gem "active_model_serializers", "~> 0.10.15"
 gem "sidekiq", "~> 8.0"
 gem "redis", "~> 5.4"
 
-gem "mjml-rails", "~> 4.15"
+gem "mjml-rails", "~> 4.16"
 
 gem "rack-cors", "~> 2.0"
